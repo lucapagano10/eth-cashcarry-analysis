@@ -51,6 +51,9 @@ spot_15m_data/*/data/spot/daily/klines/*/15m/*.csv
 !spot_15m_data/*/data/spot/daily/klines/*/
 !spot_15m_data/*/data/spot/daily/klines/*/15m/
 
+# Large HTML files (generate locally)
+*.html
+
 # Nested repositories
 binance-bulk-downloader/
 

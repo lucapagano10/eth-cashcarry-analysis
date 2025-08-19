@@ -31,8 +31,14 @@ This project analyzes ETH quarterly futures vs spot arbitrage using historical d
 
 ## 📊 Dashboard
 
-Open `eth_cashcarry_REAL_DATA_ONLY.html` in your browser for interactive analysis:
+Generate and open the interactive dashboard:
 
+```bash
+python create_final_real_data_dashboard.py
+# Opens eth_cashcarry_REAL_DATA_ONLY.html
+```
+
+Features:
 - Dark minimalistic design
 - Real-time spot vs futures price overlay
 - Historical APR time series by contract
@@ -47,12 +53,12 @@ APR = ((Futures_Price / Spot_Price - 1) / Days_to_Expiry) × 365 × 100
 
 ## 📁 Key Files
 
-- `eth_cashcarry_REAL_DATA_ONLY.html` - Main interactive dashboard
-- `create_final_real_data_dashboard.py` - Dashboard generator
+- `create_final_real_data_dashboard.py` - Main dashboard generator
 - `final_apr_verification.py` - APR calculation verification
 - `download_all_quarterly.py` - Data download script
-- `quarterly_15m_data/` - Raw quarterly futures data
-- `spot_15m_data/` - Raw spot data
+- `quarterly_15m_data/` - Raw quarterly futures data (sample files included)
+- `spot_15m_data/` - Raw spot data (sample files included)
+- Generated: `eth_cashcarry_REAL_DATA_ONLY.html` - Interactive dashboard
 
 ## 🚀 Usage
 
@@ -68,7 +74,7 @@ APR = ((Futures_Price / Spot_Price - 1) / Days_to_Expiry) × 365 × 100
    ```
 
 3. **View Results**:
-   Open `eth_cashcarry_REAL_DATA_ONLY.html` in browser
+   Open generated `eth_cashcarry_REAL_DATA_ONLY.html` in browser
 
 ## 📊 Contract Coverage
 
