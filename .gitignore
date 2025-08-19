@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.coverage
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large data files (keep structure but not all data)
+quarterly_15m_data/*/data/futures/cm/daily/klines/*/15m/*.csv
+spot_15m_data/*/data/spot/daily/klines/*/15m/*.csv
+
+# Keep directory structure
+!quarterly_15m_data/
+!quarterly_15m_data/*/
+!quarterly_15m_data/*/data/
+!quarterly_15m_data/*/data/futures/
+!quarterly_15m_data/*/data/futures/cm/
+!quarterly_15m_data/*/data/futures/cm/daily/
+!quarterly_15m_data/*/data/futures/cm/daily/klines/
+!quarterly_15m_data/*/data/futures/cm/daily/klines/*/
+!quarterly_15m_data/*/data/futures/cm/daily/klines/*/15m/
+
+!spot_15m_data/
+!spot_15m_data/*/
+!spot_15m_data/*/data/
+!spot_15m_data/*/data/spot/
+!spot_15m_data/*/data/spot/daily/
+!spot_15m_data/*/data/spot/daily/klines/
+!spot_15m_data/*/data/spot/daily/klines/*/
+!spot_15m_data/*/data/spot/daily/klines/*/15m/
+
+# Nested repositories
+binance-bulk-downloader/
+
+# Keep a few sample files for demonstration
+!quarterly_15m_data/ETHUSD_230331_15m/data/futures/cm/daily/klines/ETHUSD_230331/15m/ETHUSD_230331-15m-2023-01-01.csv
+!quarterly_15m_data/ETHUSD_230331_15m/data/futures/cm/daily/klines/ETHUSD_230331/15m/ETHUSD_230331-15m-2023-01-02.csv
+!spot_15m_data/ETHUSDT_15m/data/spot/daily/klines/ETHUSDT/15m/ETHUSDT-15m-2023-01-01.csv
+!spot_15m_data/ETHUSDT_15m/data/spot/daily/klines/ETHUSDT/15m/ETHUSDT-15m-2023-01-02.csv
